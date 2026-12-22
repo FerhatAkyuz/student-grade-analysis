@@ -1,0 +1,14 @@
+degisken,etiket,grup_a,grup_b,n_a,n_b,ort_a,ort_b,fark,welch_p,mannwhitney_p,cohens_d,etki,p_duzeltilmis,anlamli
+higher,Üniversite hedefi,Evet,Hayır,574,67,12.4042,9.0597,3.3445,0.0,0.0,1.2024,Büyük,0.0,True
+school,Okul,Gabriel Pereira,Mousinho da Silveira,422,219,12.6066,10.9909,1.6158,0.0,0.0,0.5643,Orta,0.0,True
+internet,Evde internet,Evet,Hayır,492,149,12.3211,11.1745,1.1466,0.0001,0.0001,0.3921,Küçük,0.0005,True
+address,Yerleşim,Kentsel,Kırsal,450,191,12.3178,11.4346,0.8832,0.0008,0.0001,0.3008,Küçük,0.0025,True
+sex,Cinsiyet,Kız,Erkek,380,261,12.35,11.6245,0.7255,0.0023,0.0012,0.2465,Küçük,0.0059,True
+schoolsup,Okul ek desteği,Evet,Hayır,67,574,11.4478,12.1254,-0.6777,0.0103,0.0254,-0.2292,Küçük,0.0224,True
+paid,Ücretli özel ders,Evet,Hayır,38,603,11.5,12.0896,-0.5896,0.1253,0.1841,-0.1991,İhmal edilebilir,0.2036,False
+romantic,Romantik ilişki,Evet,Hayır,235,406,11.7191,12.2488,-0.5296,0.0367,0.0869,-0.1793,İhmal edilebilir,0.0682,False
+activities,Sosyal etkinlik,Evet,Hayır,312,329,12.2212,11.8967,0.3245,0.1662,0.0447,0.1096,İhmal edilebilir,0.24,False
+famsize,Aile büyüklüğü,≤3 kişi,>3 kişi,191,450,12.1937,11.9956,0.1982,0.4237,0.7744,0.0669,İhmal edilebilir,0.5381,False
+nursery,Anaokulu,Evet,Hayır,515,126,12.0913,11.9048,0.1865,0.491,0.1964,0.0629,İhmal edilebilir,0.5381,False
+famsup,Aile eğitim desteği,Evet,Hayır,396,245,12.1187,11.951,0.1677,0.4967,0.7287,0.0566,İhmal edilebilir,0.5381,False
+Pstatus,Ebeveyn birlikteliği,Birlikte,Ayrı,561,80,12.0749,11.9125,0.1624,0.6708,0.9441,0.0548,İhmal edilebilir,0.6708,False

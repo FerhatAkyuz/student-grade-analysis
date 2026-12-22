@@ -1,0 +1,7 @@
+senaryo,model,rmse,rmse_std,r2
+Sadece profil,Taban (ortalama),2.953,0.22,-0.003
+Sadece profil,Doğrusal regresyon,2.547,0.215,0.253
+Sadece profil,Random Forest,2.464,0.136,0.297
+Dönem notları ile,Taban (ortalama),2.953,0.22,-0.003
+Dönem notları ile,Doğrusal regresyon,0.976,0.129,0.89
+Dönem notları ile,Random Forest,0.951,0.128,0.896

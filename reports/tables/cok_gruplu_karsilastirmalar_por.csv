@@ -1,0 +1,12 @@
+degisken,etiket,grup_sayisi,anova_p,kruskal_p,eta_kare,etki,p_duzeltilmis,anlamli
+failures,Geçmiş başarısızlık,4,0.0,0.0,0.1966,Büyük,0.0,True
+Medu,Anne eğitimi,5,0.0,0.0,0.0798,Orta,0.0,True
+studytime,Haftalık çalışma süresi,4,0.0,0.0,0.0645,Orta,0.0,True
+Fedu,Baba eğitimi,5,0.0,0.0,0.0465,Küçük,0.0,True
+Dalc,Hafta içi alkol,5,0.0,0.0,0.0455,Küçük,0.0,True
+goout,Arkadaşlarla dışarı çıkma,5,0.0,0.0008,0.0426,Küçük,0.0,True
+Walc,Hafta sonu alkol,5,0.0001,0.0,0.038,Küçük,0.0001,True
+freetime,Boş zaman,5,0.0006,0.0005,0.0304,Küçük,0.0008,True
+absence_group,Devamsızlık grubu,4,0.0012,0.0,0.0246,Küçük,0.0015,True
+famrel,Aile ilişkisi kalitesi,5,0.0076,0.0186,0.0216,Küçük,0.0084,True
+health,Sağlık durumu,5,0.0697,0.0397,0.0135,Küçük,0.0697,False

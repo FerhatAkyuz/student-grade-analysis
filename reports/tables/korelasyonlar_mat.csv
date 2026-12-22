@@ -1,0 +1,16 @@
+degisken,etiket,spearman_r,p,p_duzeltilmis,anlamli
+failures,Geçmiş başarısızlık,-0.3083,0.0,0.0,True
+goout,Arkadaşlarla dışarı çıkma,-0.2095,0.0,0.0003,True
+parent_edu,Ebeveyn eğitimi (en yüksek),0.2069,0.0001,0.0003,True
+Medu,Anne eğitimi,0.1912,0.0002,0.0008,True
+alc_total,Toplam alkol tüketimi,-0.155,0.0028,0.0083,True
+Fedu,Baba eğitimi,0.1523,0.0033,0.0083,True
+Walc,Hafta sonu alkol,-0.1485,0.0042,0.009,True
+absences,Devamsızlık,-0.1426,0.006,0.0112,True
+traveltime,Okula ulaşım süresi,-0.1327,0.0106,0.016,True
+age,Yaş,-0.1318,0.0112,0.016,True
+Dalc,Hafta içi alkol,-0.1309,0.0118,0.016,True
+studytime,Haftalık çalışma süresi,0.1206,0.0203,0.0254,True
+health,Sağlık durumu,-0.0822,0.1146,0.1323,False
+freetime,Boş zaman,-0.0383,0.4622,0.4953,False
+famrel,Aile ilişkisi kalitesi,0.0185,0.7234,0.7234,False
